@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "68u9DdEtTY0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Janna Krista Kim\\MyPortfolio\\MyPortfolio.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Janna Krista Kim\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.3\\microsoft.aspnetcore.app.internal.assets.10.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

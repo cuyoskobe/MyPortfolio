@@ -1,0 +1,87 @@
+body {
+    background-color: #0f172a;
+    color: #f8fafc; /* brighter white */
+    font-family: Arial, sans-serif;
+}
+
+/* Links */
+a {
+    color: #38bdf8;
+    font-weight: bold;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #020617;
+    padding: 12px;
+    font-size: 18px;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    color: #ffffff;
+    text-shadow: 0 0 10px #38bdf8; /* glow effect */
+}
+
+.hero p {
+    font-size: 18px;
+    color: #cbd5f5;
+}
+
+/* Profile Image */
+.hero img {
+    width: 150px;
+    border-radius: 50%;
+    border: 3px solid #38bdf8;
+    box-shadow: 0 0 15px #38bdf8;
+}
+
+/* Cards */
+.card {
+    background-color: #020617;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 15px 0;
+    box-shadow: 0 0 15px rgba(56,189,248,0.4);
+}
+
+.card h3 {
+    color: #38bdf8;
+    font-size: 22px;
+}
+
+.card p {
+    color: #e2e8f0;
+    font-size: 16px;
+}
+
+/* Buttons */
+button {
+    background-color: #38bdf8;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0ea5e9;
+}
+
+/* Inputs */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    background-color: #1e293b;
+    color: #ffffff;
+}
